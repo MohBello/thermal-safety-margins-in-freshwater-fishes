@@ -1,0 +1,17 @@
+species,acclimation_temp,n,CTmax_formatted,AS_formatted,MDA_formatted,SOD_formatted
+Chrysichthys nigrodigitatus,20,16,33.63 ± 0.11,135.03 ± 2.38,1.839 ± 0.037,3.70 ± 0.26
+Chrysichthys nigrodigitatus,25,16,34.70 ± 0.08,154.12 ± 3.18,2.755 ± 0.042,36.52 ± 0.34
+Chrysichthys nigrodigitatus,30,15,35.73 ± 0.11,106.62 ± 2.52,4.212 ± 0.033,58.46 ± 0.28
+Chrysichthys nigrodigitatus,33,15,35.89 ± 0.10,40.43 ± 2.47,5.458 ± 0.036,66.32 ± 0.26
+Clarias gariepinus,20,16,37.70 ± 0.07,201.01 ± 2.51,1.282 ± 0.034,1.12 ± 0.09
+Clarias gariepinus,25,16,39.58 ± 0.05,250.42 ± 1.93,1.486 ± 0.036,36.57 ± 0.26
+Clarias gariepinus,30,15,41.28 ± 0.09,258.91 ± 3.84,2.017 ± 0.038,64.30 ± 0.29
+Clarias gariepinus,33,15,42.20 ± 0.09,253.93 ± 3.05,2.245 ± 0.039,78.73 ± 0.20
+Lates niloticus,20,16,30.62 ± 0.06,162.42 ± 2.80,2.477 ± 0.040,6.50 ± 0.37
+Lates niloticus,25,16,31.30 ± 0.08,142.33 ± 2.85,4.454 ± 0.045,33.63 ± 0.29
+Lates niloticus,30,16,31.42 ± 0.10,6.16 ± 0.69,7.973 ± 0.033,43.29 ± 0.34
+Lates niloticus,33,15,31.31 ± 0.11,5.00 ± 0.00,11.180 ± 0.038,39.93 ± 0.26
+Oreochromis niloticus,20,16,35.65 ± 0.07,160.91 ± 1.78,1.384 ± 0.036,4.71 ± 0.23
+Oreochromis niloticus,25,16,37.39 ± 0.07,210.98 ± 3.01,1.865 ± 0.040,41.30 ± 0.35
+Oreochromis niloticus,30,16,38.74 ± 0.12,199.08 ± 4.47,2.693 ± 0.040,66.76 ± 0.33
+Oreochromis niloticus,33,15,39.47 ± 0.11,163.16 ± 3.97,3.264 ± 0.049,77.72 ± 0.33
